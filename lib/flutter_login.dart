@@ -108,9 +108,6 @@ class LoginWidget extends StatelessWidget {
       },
       onSuccess: (res) async {
         dprint("Logged in");
-        dprint(res);
-        dprint("creds");
-        dprint(authController.loginForm.value);
         if (enableOfflineLogin) {
           await authController.saveOfflineCreds();
         }
